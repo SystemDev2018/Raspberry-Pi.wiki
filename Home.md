@@ -1,1 +1,1 @@
-Welcome to the Raspberry-Pi wiki!
+[GitHubの使い方](https://techacademy.jp/magazine/6235)
